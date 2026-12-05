@@ -1,0 +1,16 @@
+{
+  "fid": 0.050239721046005034,
+  "inception_score": 1.9449878827549334,
+  "sampler": "ddim",
+  "sampling_steps": 50,
+  "ddim_eta": 0,
+  "num_real": 500,
+  "num_generated": 500,
+  "split": "val",
+  "seed": 2026,
+  "reverse_noise_seed": 2027,
+  "sampling_seconds": 13.017180987633765,
+  "fid_variant": "ignite-0.5.3-tutorial-1000D-softmax",
+  "preprocessing": "RGB [0,1] -> PIL uint8 -> bilinear 299x299 -> tensor [0,1]",
+  "manifest_sha256": "c4149bde7958829c8f26cabe170ae00ed019eb13d5496e30c5ccf16380669551"
+}

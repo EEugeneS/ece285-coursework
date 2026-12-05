@@ -1,0 +1,15 @@
+{
+  "data_root": "data/histopathology",
+  "out": "runs/ddpm_seed285",
+  "steps": 20000,
+  "width": 64,
+  "batch_size": 64,
+  "lr": 0.0002,
+  "ema_decay": 0.999,
+  "seed": 285,
+  "save_every": 1000,
+  "fid_every": 5000,
+  "validate_fid": true,
+  "max_seconds": 5400.0,
+  "device": "cuda"
+}

@@ -1,0 +1,7 @@
+{
+  "selected_step": 20000,
+  "all_model_and_ema_weights_finite": true,
+  "parameter_count": 12820163,
+  "manifest_sha256": "c4149bde7958829c8f26cabe170ae00ed019eb13d5496e30c5ccf16380669551",
+  "checkpoint_sha256": "7504a788fe3185d64039b0bcfa98d5e6092944ec70a04d1d95fe4fb268b41f6a"
+}

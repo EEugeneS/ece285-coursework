@@ -1,0 +1,49 @@
+{
+  "experiment_plan": {
+    "recorded_utc": "2026-12-05 04:48:13 UTC",
+    "dataset": "rushilprajapati/data-final",
+    "version": 1,
+    "subset": "Histopathology",
+    "resolution": 64,
+    "train_seed": 285,
+    "target_training_steps": 20000,
+    "validation_checkpoints": [
+      5000,
+      10000,
+      15000,
+      20000
+    ],
+    "selection": "Minimum validation Ignite tutorial FID with EMA and DDIM-50, seed 2026",
+    "primary_test_sampler": {
+      "method": "ddpm",
+      "steps": 1000
+    },
+    "secondary_test_samplers": [
+      {
+        "method": "ddim",
+        "steps": 50,
+        "eta": 0
+      },
+      {
+        "method": "ddim",
+        "steps": 100,
+        "eta": 0
+      }
+    ],
+    "test_real_count": 1000,
+    "test_generated_count": 1000,
+    "initial_noise_seed": 2027,
+    "ddpm_reverse_noise_seed": 2028,
+    "test_selection_policy": "Test scores and test examples are not used for model/checkpoint selection."
+  },
+  "selection": {
+    "step": 20000,
+    "val_loss": 0.02831163290143013,
+    "training_seconds": 1951.4764636363834,
+    "val_fid": 0.03614749283993765
+  },
+  "manifest_sha256": "c4149bde7958829c8f26cabe170ae00ed019eb13d5496e30c5ccf16380669551",
+  "correctness_checks": "Four CPU pipeline tests and GPU shape/gradient/sampling smoke checks passed",
+  "checkpoint_paths": "Normalized to repository-relative reproduction paths; raw records retained locally",
+  "artifacts": "Dataset images, model checkpoints, report sources, and operational scripts are excluded"
+}

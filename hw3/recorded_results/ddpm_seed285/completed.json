@@ -1,0 +1,6 @@
+{
+  "step": 20000,
+  "training_seconds": 1951.4764636363834,
+  "wall_seconds": 2048.0056257452816,
+  "reason": "steps"
+}

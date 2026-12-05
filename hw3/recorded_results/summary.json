@@ -1,0 +1,15 @@
+{
+  "source_images": 5179,
+  "retained": 5179,
+  "duplicates": 0,
+  "corrupt": 0,
+  "filename_groups": 2656,
+  "splits": {
+    "val": 500,
+    "test": 1000,
+    "train": 3679
+  },
+  "original_sizes": {
+    "[256, 256]": 5179
+  }
+}

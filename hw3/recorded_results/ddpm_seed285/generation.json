@@ -1,0 +1,30 @@
+{
+  "seed": 2027,
+  "reverse_noise_seed": 2028,
+  "count": 64,
+  "sampler": "ddpm",
+  "sampling_steps": 1000,
+  "training_step": 20000,
+  "trajectory_timesteps": [
+    1000,
+    500,
+    200,
+    100,
+    50,
+    10,
+    0
+  ],
+  "manifest_sha256": "c4149bde7958829c8f26cabe170ae00ed019eb13d5496e30c5ccf16380669551",
+  "environment": {
+    "packages": {
+      "torch": "2.2.1+cu121",
+      "torchvision": "0.17.1+cu121",
+      "numpy": "1.26.4",
+      "Pillow": "10.4.0",
+      "scipy": "1.13.0",
+      "pytorch-ignite": "0.5.3"
+    },
+    "cuda": "12.1",
+    "gpu": "NVIDIA RTX A5000"
+  }
+}
